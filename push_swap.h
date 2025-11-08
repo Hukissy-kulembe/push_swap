@@ -6,7 +6,7 @@
 /*   By: ckulembe <ckulembe@student.le-101.fr>      +:+   +:    +:    +:+     */
 /*                                                 #+#   #+    #+    #+#      */
 /*   Created: 2025/11/08 03:09:31 by ckulembe     #+#   ##    ##    #+#       */
-/*   Updated: 2025/11/08 03:11:17 by ckulembe    ###    #+. /#+    ###.fr     */
+/*   Updated: 2025/11/08 17:43:56 by ckulembe    ###    #+. /#+    ###.fr     */
 /*                                                         /                  */
 /*                                                        /                   */
 /* ************************************************************************** */
@@ -19,7 +19,9 @@
 # include <stdio.h>
 # include "libft/libft.h"
 
-int     check_arguments(char **str_);
+int ft_lstcontains(t_list *lst, void *content, int (*f)(int a, int b));
+
+t_list     *check_arguments(char **str_);
 int     only_digits(const char *str_);
 
 long    ft_atol(char *str_);

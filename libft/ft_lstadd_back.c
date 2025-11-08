@@ -6,7 +6,7 @@
 /*   By: ckulembe <ckulembe@student.le-101.fr>      +:+   +:    +:    +:+     */
 /*                                                 #+#   #+    #+    #+#      */
 /*   Created: 2025/11/08 10:51:34 by ckulembe     #+#   ##    ##    #+#       */
-/*   Updated: 2025/11/08 10:51:35 by ckulembe    ###    #+. /#+    ###.fr     */
+/*   Updated: 2025/11/08 19:19:34 by ckulembe    ###    #+. /#+    ###.fr     */
 /*                                                         /                  */
 /*                                                        /                   */
 /* ************************************************************************** */
@@ -17,10 +17,13 @@ void ft_lstadd_back(t_list **lst, t_list *new_)
 {
     t_list *lst_last;
 
-    if (!lst || new_)
+    if (!lst || !new_)
         return;
-    if (!*lst)
+    if (!(*lst))
+    {
         lst_last = new_;
+        *lst = lst_last;
+    }
     else
     {
         lst_last = ft_lstlast(*lst);
